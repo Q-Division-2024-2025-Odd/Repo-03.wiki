@@ -1,0 +1,13 @@
+|FUNCTIONS FROM USER PERSPECTIVE|FUNCTIONS FROM DESIGNER PERSPECTIVE|
+|--|--|
+|Alert system |Temperature, Humidity controls|
+|Easy carrying |Portability and Light weight|
+|Low noise level| Noise sensor|
+|Safety| Thermometer, Timer|
+|Uniform airflow distribution| Fan with adjustable speed|
+|Multiple trays| Expandable tray system|
+|Ease to use interface| Simple controllers|
+|Energy efficiency| Eco modes|
+|Clear view of drying process| Transparent doors|
+|Maintenance and cleaning| Non sticky or stainless-steel components|
+|Power supply |Electricity|
