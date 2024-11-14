@@ -1,3 +1,18 @@
+|FUNCTION FROM USER PERSPECTIVE|FUNCTIONS FROM DESIGNER PERSPECTIVE|
+|--|--|
+|Alert system| Temperature, Humidity controller|
+|Low noise level| Noise sensor|
+|Easy carrying |Portability and light weight|
+|Safety |Thermometer, timer|
+|Uniform airflow distribution| Fan with adjustable speed|
+|Multiple trays| Expandable tray system||
+|Ease to use interface| Simple controllers|
+|Energy efficiency| Eco modes|
+|Clear view of drying process| Transparent doors|
+|Maintenance and cleaning| Non sticky or stainless-steel components|
+|power supply| electricity|
+
+
 |SERIAL NO.|SUBFUNCTION|CONCEPT 1|CONCEPT 2|CONCEPT 3|CONCEPT 4|
 |--|--|--|--|--|--|
 |1|INPUT SYSTEM| Power button |Mode selection |Digital input |Touch screen display|
