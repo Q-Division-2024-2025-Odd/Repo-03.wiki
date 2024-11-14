@@ -4,7 +4,7 @@
 
 
 
-**Introduction**[]
+**Introduction**[A food dehydrator is a device that removes moisture from food to aid in its 
 
 
 
