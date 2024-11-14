@@ -1,0 +1,44 @@
+FUNCTION CLUSTERING
+|PRODUCE DEHYDRATION|
+|--|
+
+
+|PRE-DEHYDRATION| DURING DEHYDRATION| INDICATOR|
+|--|--|--|
+|1.Washing|1.Sense the fruits and vegetables| Power of on indicator|
+|2. Cutting|2.Maintaining temperature |2. indicator|
+|3. Placing |3. Air circulation|3.Humidity indicator|
+||4.Ventilation|4. Alert system|
+
+
+|SUBSYSTEM LIST|
+|--|
+
+|SL.NO|SUB SYSTTEM|
+|--|--|
+|1|Pre dehydration|
+|2|During dehydrator|
+|3|Indicator|
+
+|Interaction details|
+|--|
+
+|Sub system 1|Sub system 2|Sub system 3|
+|--|--|--|
+|Spatial| Yes| No|
+|Data |No| Yes|
+|Material |No| No|
+
+|Sub system 2|Sub system 2|Sub system 3|
+|--|--|--|
+|Spatial| Yes| No|
+|Data| No| No|
+|Material| Yes |No|
+
+|Sub system 3|Sum system 1|Sub system 3|
+|--|--|--|
+|Spatial| No| No|
+|Data| Yes| No|
+|Material| No| No|
+ 
+ 
