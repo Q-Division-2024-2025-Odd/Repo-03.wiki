@@ -36,3 +36,8 @@
 |Alert system| Audible alert![image](https://github.com/user-attachments/assets/d0ccc0af-9b46-44b6-a6b6-a2587dae95de)| Visual alert![image](https://github.com/user-attachments/assets/bd04618b-af5d-4699-a3ab-3ecee137e2ca)| Remote alert![image](https://github.com/user-attachments/assets/82a433fc-46ec-4959-a022-56b417ced6ef)|
 |Temperature controller| Thermostats![image](https://github.com/user-attachments/assets/f9b9f78d-d5cb-4868-814a-4c9992ab5854)| Insulation![image](https://github.com/user-attachments/assets/41fa7058-526c-47f5-9257-b58ffd3410c1)|Resistance temperature detector![image](https://github.com/user-attachments/assets/582d2155-225a-4fb8-9ebc-8789a30b71f3)|
 |Mode of power consumption| Solar![image](https://github.com/user-attachments/assets/f1ec8dc2-e582-4ec2-a9c4-50d584d63eff)| Electric![image](https://github.com/user-attachments/assets/4a616672-4a48-4680-bc71-c68dfeb92b4b) |
+
+
+|MORPHOLOGICAL CHART|
+|--|
+|![image](https://github.com/user-attachments/assets/1204620c-d5d4-422e-92b7-318270cee5b6)|
