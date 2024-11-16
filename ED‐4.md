@@ -1,6 +1,8 @@
 FUNCTION CLUSTERING
 |PRODUCE DEHYDRATION|
 |--|
+|![image](https://github.com/user-attachments/assets/604cca04-fd08-485e-80fa-581498aa0cc5)|
+
 
 
 |PRE-DEHYDRATION| DURING DEHYDRATION| INDICATOR|
