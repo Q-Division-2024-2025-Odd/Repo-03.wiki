@@ -19,11 +19,20 @@ SL NO|QUESTION|ANSWER|OBJECTIVE|FUNCTION|CONSTRAINT|
 |17|Do you want machine with multiple trays? |yes |yes|||
 
 
-|PROBLEM DEFENATION|
+|PROBLEM DEFENATION 1|
 |--|
-|Design a dehydrator machine which is able to do hygienic dehydration process. Machine should store vegetables, fruits and machine should be easily portable with multiple trays. Machine should have at least three compartment and have the capacity to store 5 kg and dimension of machine should be 1.5 x 1.5feet x 1.5 feet with 500_1000watt of power consumption. Machine should have 5 years of warranty with minimal level of sound. Machine should have alert system, temperature controller, humidity controller and even air flow distribution and should reduce bulk weight of fruits and vegetables. |
+|Design a dehydrator machine which is able to do hygienic dehydration process. Machine should store vegetables, fruits and machine should be easily portable with multiple trays. Machine should have at least three compartment and have the capacity to store 5 kg and dimension of machine should be 1.5feet x 1.5 feet with 500_1000watt of power consumption. Machine should have 5 years of warranty with minimal level of sound. Machine should have alert system, temperature controller, humidity controller and even air flow distribution and should reduce bulk weight of fruits and vegetables. |
 
 |PROBLEM DEFINATION 2|
 |--|
+|Design a portable and hygienic dehydration machine capable of efficiently dehydrating fruits and vegetables using multiple trays. The machine should have compact design with the dimensions of approximately 1.5*1.5 feet and power consumption of 500-1000 watts. It must feature a temperature control, an even air flow distribution mechanism, and an alert system for enhanced usability. Additionally, it should be durable with a warranty of at least 5 years and effectively reduce the bulk weight of fruits and vegetable while ensuring minimal noise during the dehydration process|
+
+|PROBLEM DEFINATION 3|  
+|--|
+|The challenge is to create a reliable and user-friendly produce dehydration machine that ensure hygienic processing and preserve product quality. The machine should have the capacity to handle up to 5 kg using multiple trays and provide uniform drying through advanced uniform distribution. It must operate within 500-1000 watts of power, have features like temperature and humidity control, and include an alert system for enhanced functionality. Designed for portability and ease of use, the machine should have compact form factor (1.5*1.5feet) and offer a long lifespan within minimal voice, supported by a5-year warranty.|
+
+
+
+ 
 
 
