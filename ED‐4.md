@@ -7,7 +7,7 @@ FUNCTION CLUSTERING
 
 |PRE-DEHYDRATION| DURING DEHYDRATION| INDICATOR|
 |--|--|--|
-|1.Washing|1.Sense the fruits and vegetables| Power of on indicator|
+|1.Washing|1.Sense the fruits and vegetables|1. Power on off indicator|
 |2. Cutting|2.Maintaining temperature |2. indicator|
 |3. Placing |3. Air circulation|3.Humidity indicator|
 ||4.Ventilation|4. Alert system|
