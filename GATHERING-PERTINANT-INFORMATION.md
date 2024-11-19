@@ -1,11 +1,11 @@
 |Need Statement|
 |--|
-|PRODUCE DENYDRATION |
+|PRODUCE DEHYDRATOR |
 
 |Introduction|
 |--|
-|Produce dehydration is one of the oldest and most effective methods of food preservation, utilized to extend the usability of fruits, vegetables, and other perishable products. typically, through natural or artificial means such as air drying, sun drying, or mechanical dehydration technique like freeze-drying and vacuum drying.| 
-|Food dehydrator is a process of reducing moisture of food to low levels for improved shelf life by adding one or more forms of energy to the food.|
+|Dehydration is one of the oldest and most effective methods of food preservation, utilized to extend the usability of fruits, vegetables, and other perishable products. typically, through natural or artificial means such as air drying, sun drying, or mechanical dehydration technique like freeze-drying and vacuum drying.| 
+|Food dehydration is a process of reducing moisture of food to low levels for improved shelf life by adding one or more forms of energy to the food.|
 
 
 
