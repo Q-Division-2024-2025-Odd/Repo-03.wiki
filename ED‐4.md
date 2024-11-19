@@ -16,10 +16,10 @@ FUNCTION CLUSTERING
 |SUBSYSTEM LIST|
 |--|
 
-|SL.NO|SUB SYSTTEM|
+|SL.NO|SUB SYSTEM|
 |--|--|
 |1|Pre dehydration|
-|2|During dehydrator|
+|2|During dehydration|
 |3|Indicator|
 
 |Interaction details|
@@ -37,7 +37,7 @@ FUNCTION CLUSTERING
 |Data| No| No|
 |Material| Yes |No|
 
-|Sub system 3|Sum system 1|Sub system 3|
+|Sub system 3|Sub system 1|Sub system 3|
 |--|--|--|
 |Spatial| No| No|
 |Data| Yes| No|
