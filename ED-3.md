@@ -19,7 +19,7 @@ TASK 2:WRITE PUGH CHAT FOR THE 4 ALTERNATIVE DESIGNS SHOWN IN FIGURES
 JUSTIFICATION FOR THE SCORES GIVEN
 |DESIGN NO.|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR SCORE|
 |--|--|--|--|
-|1|Battery indicator|-9||
+|1|Battery indicator|-9|it does not indicate score in percentage|
 ||Ease of use|-7|Design has sharp squared edge|
 ||Portability|-10|It may not be ideal for frequent mobility|
 ||Use of standard parts|-4|Not easily available|
