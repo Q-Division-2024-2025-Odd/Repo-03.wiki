@@ -1,0 +1,7 @@
+|SL NO|SENSORS|
+|--|--|
+|1.| ESP32 to Relay: The ESP32 will send digital signals to control the relay or for switching the heating element and fan on/off.|
+|2. |DHT22 Sensor to ESP32: The DHT22 sensor will be connected to one of the digital input pins of the ESP32 to monitor the temperature and humidity.|
+|3. |Relay Control for Heating: The ESP32 can turn the relay on or off, controlling the heating element's power supply.|
+|4. |Fan Control: A similar setup to the heating element, with the relay or MOSFET controlled by the ESP32.|
+
