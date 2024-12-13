@@ -12,6 +12,6 @@
 |![Screenshot 2024-12-07 110850](https://github.com/user-attachments/assets/207801c4-d788-4bb8-8078-ad785843643f)|
 |--|
 |
-![Screenshot 2024-12-10 182918](https://github.com/user-attachments/assets/052cef70-ce63-402e-9a67-cb9446f5a30a)|
+![image](https://github.com/user-attachments/assets/f7588260-9511-4bef-8c31-8987dc13ce52)|
 |--|
 
