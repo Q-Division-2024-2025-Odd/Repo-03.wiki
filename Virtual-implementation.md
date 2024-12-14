@@ -4,5 +4,9 @@
 
 ![image](https://github.com/user-attachments/assets/0eb6de28-814d-4ee2-8e56-5f3bad0d3439)
 
+The mechanism use is gear mechanism
+![image](https://github.com/user-attachments/assets/000ced95-1f87-4b8b-9975-c0acc0151a08)
+
+
 
 
