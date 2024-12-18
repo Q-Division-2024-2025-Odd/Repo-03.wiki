@@ -5,8 +5,7 @@
 |3. |Relay Control for Heating: The ESP32 can turn the relay on or off, controlling the heating element's power supply.|
 |4. |Fan Control: A similar setup to the heating element, with the relay or MOSFET controlled by the ESP32.|
 
-|
-![image](https://github.com/user-attachments/assets/f7588260-9511-4bef-8c31-8987dc13ce52)|
+|![image](https://github.com/user-attachments/assets/9288a68c-8e33-4704-b6af-a0e8ac99d48c)|
 |--|
 
 |ESP32: The ESP32 microcontroller controlling and coordinating all other components.
